@@ -1,0 +1,110 @@
+<mvc:View controllerName="nm.project3.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+      <content>
+
+          <!-- 1 -->
+            <!-- <Table items="{studentModel>/Students}">
+        <columns>
+            <Column><Text text="First Name" /></Column>
+            <Column><Text text="Last Name" /></Column>
+            <Column><Text text="Age" /></Column>
+            <Column><Text text="Marks" /></Column>
+            <Column><Text text="DOB" /></Column>
+        </columns>
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{studentModel>firstName}" />
+                    <Text text="{studentModel>lastName}" />
+                    <Label text="{studentModel>age}" />
+                    <Input value="{studentModel>marks}" type="Number" />
+                    <DatePicker value="{studentModel>DOB}" valueFormat="yyyy-MM-dd" displayFormat="long" />
+                </cells>
+            </ColumnListItem>
+        </items>
+    </Table> -->
+
+
+
+    <!-- 2 -->
+     <!-- <List
+        headerText="Employee Details"
+        items="{/Employees}">
+
+        <ObjectListItem
+            title="{name} , {sal} ,{height} ,{weight}">
+        </ObjectListItem>
+    </List> -->
+
+    
+
+
+    <!-- 3 -->
+
+      <!-- <List
+        headerText="Product Details"
+        items="{/products}">
+
+        <ObjectListItem
+            title="{name} , Rs {price}/-">
+        </ObjectListItem>
+    </List> -->
+
+
+
+    <!-- 5 -->
+    <!-- <Table
+        id="bookTable"
+        items="{/books}">
+
+        <columns>
+            <Column><Text text="Book Name"/></Column>
+            <Column><Text text="Author"/></Column>
+            <Column><Text text="Genre"/></Column>
+            <Column><Text text="Price"/></Column>
+            <Column><Text text="Quantity"/></Column>
+        </columns>
+          <items>
+                   <ColumnListItem>
+                     <cells>
+                    <Text text="{name}"/>
+                    <Text text="{author}"/>
+                    <Text text="{genre}"/>
+                    <Text text="{= ${price} >300 ? 'Costly' : 'Not Costly' }"/> 
+                    <Text text="{quantity}"/>
+                     </cells>
+                   </ColumnListItem>
+             </items>
+
+
+
+    </Table> -->
+
+
+
+    <!--  -->
+    <!-- <Label text="firstName" />
+    <Input id="iput" value=""/>
+     
+    <Label text="lastName" />
+    <Input id="iput2" value=""/>
+
+    <Button
+      text="OK"
+      press="onPress"/>
+
+    <Input id="iput3" value=""/>   -->
+
+
+    <!-- <Button
+      text="OK"
+      press="onClickButton"/> -->
+
+      <Input id="input1" value="" liveChange="onInput"></Input>
+
+      </content>
+
+    </Page>
+</mvc:View>

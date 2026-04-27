@@ -1,0 +1,62 @@
+<mvc:View controllerName="nm.project6.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f">
+    <Page>
+
+    <FlexBox height="100%" width="100%" justifyContent="Center" alignItems="Center" class="loginPage">
+
+    <f:Card width="350px" class="loginCard">
+
+        <f:content>
+
+            <VBox
+                width="100%"
+                alignItems="Center"
+                justifyContent="Center"
+                class="sapUiMediumMargin">
+
+                <Input
+                    id="username"
+                    placeholder="Enter Username"
+                    width="100%" />
+
+                <Input
+                    id="password"
+                    type="Password"
+                    placeholder="Enter Password"
+                    width="100%" />
+
+                <Button
+                    text="Login"
+                    icon="sap-icon://open-command-field"
+                    type="Emphasized"
+                    press="onLogin"
+                    width="100%" />
+
+            </VBox>
+
+        </f:content>
+
+    </f:Card> 
+
+</FlexBox>
+
+
+
+    <footer>
+    <Toolbar class="customFooter">
+
+        <FlexBox width="100%" justifyContent="Center">
+            <Button text="Reject" type="Reject" class="btnReject"/>
+            <Button text="Reward" type="Accept" class="btnReward"/>
+            <Button text="Cancel" type="Transparent" class="btnCancel"/>
+            <Button text="tree" press="tree"></Button>
+        </FlexBox>
+
+    </Toolbar>
+    </footer>
+
+
+    </Page>
+</mvc:View>

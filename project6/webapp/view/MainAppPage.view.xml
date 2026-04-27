@@ -1,0 +1,30 @@
+<mvc:View controllerName="nm.project6.controller.MainAppPage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt">
+
+    <SplitApp id="splitApp" class="mainSplitApp">
+    <masterPages>
+    <Page showHeader="false">
+     <tnt:ToolPage class="toolPage">
+        <tnt:sideContent>
+            <tnt:SideNavigation itemSelect="onItemSelect" class="sideNav">
+                <tnt:NavigationList class="navList">
+                    <tnt:NavigationListItem text="Dashboard" key="dashboard" icon="sap-icon://bbyd-dashboard" />
+                    <tnt:NavigationListItem text="Departments" key="departments" icon="sap-icon://accelerated" />
+                    <tnt:NavigationListItem text="Reports" key="reports" icon="sap-icon://manager-insight" />
+                </tnt:NavigationList>
+            </tnt:SideNavigation>
+        </tnt:sideContent>
+    </tnt:ToolPage>
+    </Page>
+    </masterPages>
+     <detailPages>
+        <Page showFooter="false">
+            <Text text="Please select an option"/>
+        </Page>
+    </detailPages>
+    </SplitApp>
+
+
+</mvc:View>

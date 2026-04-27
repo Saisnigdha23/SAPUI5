@@ -1,0 +1,31 @@
+<mvc:View controllerName="nm.project6.controller.Departments"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page>
+    <!-- <Text text="departments"></Text> -->
+
+    <Table items="{employeeData>/employeee}">
+       <columns>
+          <Column><Text text="Employee Name" /></Column>
+          <Column><Text text="Department" /></Column>
+          <Column><Text text="Role" /></Column>
+          <Column><Text text="Present Days" /></Column>
+          <Column><Text text="Salary" /></Column>
+      </columns>
+      <items>
+			<ColumnListItem>
+				<cells>
+        <Text text="{employeeData>name}" />
+        <Text text="{employeeData>department}" />
+        <Text text="{employeeData>role}" />
+        <Text text="{employeeData>presentDays}" />
+        <Text text="{employeeData>salary}" />
+
+        </cells>
+      </ColumnListItem>
+      </items>
+     </Table>
+    
+
+    </Page>
+</mvc:View>

@@ -1,0 +1,148 @@
+/* Enter your custom styles here */
+
+
+
+/* TABLE CONTAINER */
+.myNiceTable {
+    margin-top: 20px !important;
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+
+/* HEADER */
+.myNiceTable .sapMColumnHeader {
+    background: linear-gradient(90deg, #36d1dc, #5b86e5) !important;
+}
+
+.myNiceTable .sapMColumnHeader .sapMText {
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+
+/* ROWS */
+/* Default row */
+.myNiceTable .sapMLIB {
+    transition: all 0.3s ease !important;
+}
+
+/* Alternate rows */
+.myNiceTable .sapMLIB:nth-child(even) {
+    background-color: #f4f8ff !important;
+}
+
+/* Hover effect */
+.myNiceTable .sapMLIB:hover {
+    background-color: #e6f0ff !important;
+    transform: scale(1.01);
+}
+
+
+/* CELL TEXT */
+.myNiceTable .sapMText {
+    font-size: 14px;
+    color: #333;
+}
+
+
+
+/* BORDER BETWEEN ROWS */
+.myNiceTable .sapMLIB {
+    border-bottom: 1px solid #e0e6ed;
+}
+
+
+.myNiceTable .sapMLIB:hover {
+    background: linear-gradient(to right, #dfe9f3, #ffffff) !important;
+}
+
+
+
+
+
+/* SEARCH FIELD CONTAINER */
+.niceSearch {
+    display: block;
+    margin: 12px auto !important;
+    border-radius: 30px !important;
+    background: #ffffff !important;
+    border: 2px solid transparent !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+    transition: all 0.3s ease;
+}
+
+
+/* Input text inside */
+.niceSearch input {
+    padding: 10px 16px;
+    font-size: 14px;
+}
+
+
+/* Hover effect */
+.niceSearch:hover {
+    border: 2px solid #5b86e5 !important;
+    box-shadow: 0 6px 18px rgba(91,134,229,0.3) !important;
+}
+
+
+/* Focus (when typing) */
+.niceSearch:focus-within {
+    border: 2px solid #36d1dc !important;
+    box-shadow: 0 0 10px rgba(54,209,220,0.6) !important;
+}
+
+
+/* Placeholder styling */
+.niceSearch input::placeholder {
+    color: #888;
+    font-style: italic;
+}
+
+
+/* Optional: icon color (search icon) */
+.niceSearch .sapMSF {
+    color: #5b86e5 !important;
+}
+
+
+
+
+/* CHART CONTAINER */
+.niceChart {
+    margin-top: 20px !important;
+    padding: 20px !important;
+    background: linear-gradient(135deg, #ffffff, #f5f9ff) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15) !important;
+    transition: all 0.3s ease;
+}
+
+
+/* Hover lift effect */
+.niceChart:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+
+/* Inner chart area spacing */
+.niceChart .sapVizFrame {
+    border-radius: 12px;
+}
+
+
+/* Optional: add subtle border glow */
+.niceChart {
+    border: 2px solid transparent;
+}
+
+.niceChart:hover {
+    border: 2px solid #5b86e5;
+}

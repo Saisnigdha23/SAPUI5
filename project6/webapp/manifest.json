@@ -1,0 +1,166 @@
+{
+  "_version": "1.82.0",
+  "sap.app": {
+    "id": "nm.project6",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.20.4",
+      "toolsId": "dd54694d-5044-4217-be07-11ffc0067619"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.145.0",
+      "libs": {
+        "sap.m": {},
+        "sap.viz": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "nm.project6.i18n.i18n"
+        }
+      },
+      "treeTable":{
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/treetable.json"
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "nm.project6.view",
+        "async": true,
+        "viewPath": "nm.project6.view"
+      },
+      "routes": [
+        {
+          "name": "RouteView1",
+          "pattern": ":?query:",
+          "target": [
+            "TargetView1"
+          ]
+        },
+        {
+          "name": "MainAppPage",
+          "pattern": "MainAppPage",
+          "target": "MainAppPage"
+        },
+        { 
+          "name": "dashboard",
+          "pattern": "dashboard",
+          "target": [
+            "dashboard"
+          ]
+        },
+        { 
+          "name": "departments",
+          "pattern": "departments",
+          "target": [
+            "departments"
+          ]
+        },
+        { 
+          "name": "reports",
+          "pattern": "reports",
+          "target": [
+            "reports"
+          ]
+        },
+        { 
+          "name": "treepage",
+          "pattern": "treepage",
+          "target": [
+            "treepage"
+          ]
+        }
+        
+      ],
+      "targets": {
+        "TargetView1": {
+          "id": "View1",
+          "name": "View1"
+        },
+        "MainAppPage":{
+          "name": "MainAppPage"
+        },
+        "dashboard": {
+          "name": "Dashboard",
+          "controlId":"splitApp",
+          "controlAggregation": "detailPages",
+          "parent": "MainAppPage"
+        },
+        "departments": {
+          "name": "Departments",
+          "controlId":"splitApp",
+          "controlAggregation": "detailPages",
+          "parent": "MainAppPage"
+        },
+        "reports": {
+          "name": "Reports",
+          "controlId":"splitApp",
+          "controlAggregation": "detailPages",
+          "parent": "MainAppPage"
+        },
+        "treepage": {
+          "id": "TreeTable",
+          "name": "TreeTable"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "nm.project6.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "nmproject6"
+  }
+}

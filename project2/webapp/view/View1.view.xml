@@ -1,0 +1,167 @@
+<mvc:View controllerName="project2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+     <Button
+      text="Say Hello"
+      press=".onShowHello"/>
+
+
+      <Input
+      value="{/recipient/name}"
+      description="Hello {/recipient/name}"
+      valueLiveUpdate="true"
+      width="60%"/>
+
+
+       <!-- 1 -->
+        
+        <HBox>
+      	<RadioButtonGroup id="GroupA">
+			<RadioButton text="Easy" />
+			<RadioButton text="Medium" />
+			<RadioButton text="Difficult" />
+		</RadioButtonGroup>
+        </HBox>
+
+
+        <!-- 2 -->
+        <VBox
+                alignItems="Center"
+                justifyContent="Center"
+                height="50%">
+                <items>
+                    <Input
+                        id="usernameInput"
+                        placeholder="Enter Username"
+                        width="300px"
+                        required="true" />
+                    <Input
+                        id="passwordInput"
+                        placeholder="Enter Password"
+                        type="Password"
+                        width="300px"
+                        required="true" />
+                   <Button
+                        text="Login"
+                        tooltip="World Icon"
+                        press="onPress"
+                        
+                        />
+                </items>
+            </VBox>
+
+
+
+
+
+
+            <!-- 3 -->
+
+        <HBox
+              alignItems="Center"
+              justifyContent="Start">
+        <Label
+            text="Employee Name"
+            labelFor="employeeNameInput"/>
+        <Input
+            id="employeeNameInput"
+            value="Sai"
+            width="200px"/>
+    </HBox>
+
+
+
+
+
+<!-- 4 -->
+         <Table items="{/Employees}">
+                <columns>
+                    <Column><Text text="First Name" /></Column>
+                    <Column><Text text="Last Name" /></Column>
+                    <Column><Text text="Country" /></Column>
+                    <Column><Text text="Designation" /></Column>
+                </columns>
+                <items>
+                    <ColumnListItem>
+                            <cells>
+                                <Text text="{FirstName}" />   
+                                <Text text="{LastName}" />
+                                <Text text="{Country}" />
+                                <Text text="{Designation}" />
+                            </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+
+
+
+
+            <!-- 5 -->
+            <Bar>
+            <contentLeft>
+                <Image src="" height="200%" />
+            </contentLeft>
+            <contentMiddle>
+                <Title text="Please write something....." />
+            </contentMiddle>
+            <contentRight>
+                <Button text="Submit" type="Emphasized" press="onSubmit" />
+            </contentRight>
+           </Bar>
+
+
+
+
+
+
+<Table id="idProductsTable" items="{employeeData>/employeee}" mode="MultiSelect" itemPress="onRowClick">
+		 <columns>
+		<Column width="12em"><Text text="Employee ID" /></Column>
+		<Column width="12em"><Text text="Name" /></Column>
+        <Column width="12em"><Text text="Department" /></Column>
+        <Column width="12em"><Text text="Salary" /></Column>
+        <Column width="12em"><Text text="Location" /></Column>
+		</columns>
+
+		<items>
+			<ColumnListItem vAlign="Middle" type="Active">
+				<cells>
+					<Text text="{employeeData>EmpId}" />
+					<Text text="{employeeData>Name}" />
+          <Text text="{employeeData>Department}" />
+          <Text text="{employeeData>Salary}" />
+          <Text text="{employeeData>Location}" />
+				</cells>
+			</ColumnListItem>
+		</items>
+	</Table>
+
+
+
+   <VBox>
+		  <f:SimpleForm binding="{employeeData2>/}">
+			<f:content>
+				<Label text="Emp ID" />
+				    <Input value="{employeeData2>EmpId}" />
+				<Label text="Name" />
+				    <Input value="{employeeData2>Name}"></Input>
+			  <Label text="Department" />
+				    <Input value="{employeeData2>Department}"></Input>
+				<Label text="Salary" />
+            <Input value="{employeeData2>Salary}" />
+        <Label text="Location" />
+            <Input  value="{employeeData2>Location}" />   
+
+        <Button press="onPress" text="button"></Button>    
+			</f:content>
+		</f:SimpleForm>
+	</VBox>  
+
+        
+
+
+    </Page>
+</mvc:View>

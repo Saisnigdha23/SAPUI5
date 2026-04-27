@@ -1,0 +1,55 @@
+<mvc:View
+    controllerName="nm.project6.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.f"
+    xmlns:card="sap.f.cards"
+    xmlns:unified="sap.ui.unified">
+
+    <Page title="">
+
+        <VBox class="sapUiMediumMargin" width="100%" alignItems="Center">
+
+            <!-- PROFILE CARD -->
+            <f:Card width="350px">
+
+                <!-- HEADER -->
+                <f:header>
+                    <card:Header
+                        title="Saeee"
+                        subtitle="SAPUI5 Developer"
+                        iconSrc="sap-icon://employee"/>
+                </f:header>
+
+                <!-- CONTENT -->
+                <f:content>
+                    <VBox class="sapUiSmallMargin">
+                        <Text text="Email: saisnigdha2305@gmail.com"/>
+                        <Text text="Phone: 7978132166"/>
+                        <Text text="Department: Developer SAPUI5"/>
+                    </VBox>
+                </f:content>
+
+            </f:Card>
+
+            <!-- CALENDAR CARD -->
+            <f:Card width="500px" class="sapUiMediumMarginTop">
+
+                <!-- HEADER -->
+                <f:header>
+                    <card:Header title="Calendar &amp; Meetings"/>
+                </f:header>
+
+                <!-- CONTENT -->
+                <f:content>
+                    <VBox class="sapUiSmallMargin">
+                        <unified:Calendar width="100%"/>
+                    </VBox>
+                </f:content>
+
+            </f:Card>
+
+        </VBox>
+
+    </Page>
+</mvc:View>

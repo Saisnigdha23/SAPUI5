@@ -1,0 +1,44 @@
+<core:FragmentDefinition
+   xmlns="sap.m"
+   xmlns:core="sap.ui.core"
+   xmlns:f="sap.ui.layout.form">
+   <Dialog id="helloDialog" title="helloo...its Saeee">
+
+  
+    <f:SimpleForm binding="{viewModel2>/}">
+      <f:content>
+        <Label text="Emp ID"/>
+        <Input value="{viewModel2>EmpId}"/>
+
+        <Label text="Name"/>
+        <Input value="{viewModel2>Name}"/>
+
+        <Label text="Department"/>
+        <Input value="{viewModel2>Department}"/>
+
+        <Label text="Salary"/>
+        <Input value="{viewModel2>Salary}"/>
+
+        <Label text="Location"/>
+        <Input value="{viewModel2>Location}"/>
+
+        <Button press="onDialog" text="button"/>
+     </f:content>
+     </f:SimpleForm>
+
+
+
+   
+   <beginButton>
+         <Button text="SAVE" press="onSave"></Button>
+   </beginButton>
+
+   <endButton>
+         <Button text="CANCEL" press="onCancel"></Button>
+   </endButton>
+
+
+   </Dialog>
+   
+
+</core:FragmentDefinition>

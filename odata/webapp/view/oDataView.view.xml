@@ -1,0 +1,48 @@
+<mvc:View controllerName="odata.controller.oDataView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+    
+    <Toolbar>
+    <SearchField width="60%" search=".onSearch"/>
+    <Button  text="Refresh" icon="sap-icon://refresh" press="onRefresh"></Button>
+    <Button  text="Nav" icon="sap-icon://navigation-right-arrow" press="onNav"></Button>
+
+    </Toolbar>
+
+    <Table id="productTable" items="{/Products}" itemPress="onRowClick" >
+
+    <columns>
+        <Column><Text text="ID"/></Column>
+        <Column><Text text="Name"/></Column>
+        <Column><Text text="Description"/></Column>
+        <Column><Text text="ReleaseDate"/></Column>
+        <Column><Text text="DiscontinuedDate"/></Column>
+        <Column><Text text="Rating"/></Column>
+        <Column><Text text="Price"/></Column>
+    </columns>
+
+    <items>
+        <ColumnListItem type="Active">
+            <cells>
+                <Text text="{ID}"/>
+                <Text text="{Name}"/>
+                <Text text="{Description}"/>
+                <Text text="{ReleaseDate}"/>
+                <Text text="{DiscontinuedDate}"/>
+                <!-- <Text text="{Rating}"/> -->
+                 <RatingIndicator maxValue="5" value="{Rating}" />
+                <Text text="{ path:'Price', formatter:'.formatter.checkSalary' }"/>
+                <!-- <Text text="{ProductModel>Price}"/> -->
+            </cells>
+        </ColumnListItem>
+    </items>
+
+</Table> 
+
+    
+
+
+    </Page>
+</mvc:View>

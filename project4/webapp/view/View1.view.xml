@@ -1,0 +1,254 @@
+<mvc:View xmlns:form="sap.ui.layout.form" controllerName="project4.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+	  xmlns:f="sap.ui.layout.form"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+    <content>
+      <form:SimpleForm>
+
+    <Label required="true" text="EMPLOYEE ID"></Label>
+    <Input id="empID" type="Number"  value="" placeholder=" Please enter your Employee ID" required="true"></Input>
+    <Label required="true" text="FIRST NAME"></Label>
+    <Input id="Fname" type="Text" value="" placeholder="Please enter your First Name" required="true"></Input>
+    <Label required="true" text="LAST NAME"></Label>
+    <Input id="lName" type="Text" value="" placeholder="Please enter your Last Name" required="true"></Input>
+    <Label required="true" text="EMAIL ID"></Label>
+    <Input id="email" type="Email" value="" placeholder="Please enter your Email" required="true"></Input>
+    <Label required="true" text="PHONE NO."></Label>
+    <Input id="phoneNo" type="Number" value="" placeholder="Mobile No." required="true"></Input>
+
+
+    <Label required="true" text="GENDER"></Label>
+    <RadioButtonGroup id="gender" >
+    <RadioButton text="Male" editable="true"/>
+    <RadioButton text="Female" editable="true"/>
+    <RadioButton text="Others" editable="true"/>
+    </RadioButtonGroup>
+
+    <Label required="true" text="DEPARTMENT"></Label>
+    <ComboBox id="department" selectedKey="">
+       <core:Item key= "HR" text="HR"/>
+       <core:Item key= "Sales" text="Sales"/>
+       <core:Item key= "Developer" text="Developer"/>
+       <core:Item key= "Consultant" text="Consultant"/>
+    </ComboBox>
+
+
+    <Label id="DOJ" required="true" text="DATE OF JOINING"></Label>
+    <DatePicker></DatePicker>
+
+    <Label required="true" text="IS EMPLOYEE ACTIVE ?"></Label>
+    <Switch  id="active" enabled="true"></Switch>
+    
+
+    <Label required="true" text="BUTTONS"></Label>
+    <HBox>
+    <Button text="Submit" press="onPress"/>
+    <Button text="Clear" press="onClear"/>
+    </HBox>
+
+
+      </form:SimpleForm>
+    </content>
+
+
+
+
+
+
+<!-- 16/02/2026 -->
+
+<!-- property binding with named model -->
+    <Input value="{myCompany>/company/name}"></Input>
+    <Input value="{myCompany>/company/address}"></Input>
+    <Input value="{myCompany>/company/code}"></Input>
+
+
+<!-- property binding with default model -->
+    <Input value="{/company/name}"></Input>
+    <Input value="{/company/address}"></Input>
+    <Input value="{/company/code}"></Input>
+
+
+<!-- binding with array -->
+    <Input value="{myCompany2>/company/1/address/0/at}"></Input>
+
+
+
+
+    <!-- Do an element binding in a VBox. Inside the Vbox take (Input and Text controls) to show the data. -->
+
+    <!-- with named model -->
+
+    <VBox binding="{myCompany2>/company/1/address/1}">
+        <Input value="{myCompany2>at}"></Input>
+        <Text text="{myCompany2>at}"></Text>
+    </VBox>
+
+
+    <!-- with default model -->
+
+    <VBox binding="{/company}">
+        <Input value="{name}"></Input>
+        <Text text="{code}"></Text>
+    </VBox>
+    
+
+
+
+    <!-- Create a simple form with the student details and do a context binding -->
+
+           <!-- with default model -->
+     <content>
+        <form:SimpleForm binding="{/students}"> 
+                  <Label text="school id"></Label>
+                  <Input value="{id}"></Input>
+
+                  <Label text="name"></Label>
+                  <Input value="{name}"></Input>
+
+                  <Label text="address"></Label>
+                  <Input value="{address}"></Input>
+        </form:SimpleForm>
+     </content>
+
+
+
+       <!-- with named model-->
+      <content>
+        <form:SimpleForm binding="{sSchool>/students}"> 
+                  <Label text="school id"></Label>
+                  <Input value="{sSchool>id}"></Input>
+
+                  <Label text="name"></Label>
+                  <Input value="{sSchool>name}"></Input>
+
+                  <Label text="address"></Label>
+                  <Input value="{sSchool>address}"></Input>
+        </form:SimpleForm>
+     </content>
+
+
+
+
+     <!-- List/aggregation binding -->
+
+     <Table items="{listBind>/Invoices}">
+       <columns>
+          <Column><Text text="Product Name" /></Column>
+          <Column><Text text="Quantity" /></Column>
+          <Column><Text text="Extended Price" /></Column>
+          <Column><Text text="Shipper Name" /></Column>
+          <Column><Text text="Shipped Date" /></Column>
+          <Column><Text text="Status" /></Column>
+      </columns>
+      <items>
+			<ColumnListItem>
+				<cells>
+        <Text text="{listBind>ProductName}" />
+        <Text text="{listBind>Quantity}" />
+        <Text text="{listBind>ExtendedPrice}" />
+        <Text text="{listBind>ShipperName}" />
+        <Text text="{listBind>ShippedDate}" />
+        <Text text="{listBind>Status}" />
+
+        </cells>
+      </ColumnListItem>
+      </items>
+     </Table>
+
+
+
+
+
+
+
+              <!-- task on list/aggregation binding -->
+
+      <!-- <Toolbar>
+				<ToolbarSpacer/>
+            <ComboBox items="{employeeData>/employeee}">
+      	       <core:Item key="{employeeData>Name}" text="{employeeData>Name}" />
+           </ComboBox>
+      </Toolbar>     
+
+
+     <Table items="{employeeData>/employeee}">
+         <columns>
+               <Column><Text text="EMPLOYEE ID"></Text></Column>
+               <Column><Text text="NAME"></Text></Column>
+               <Column><Text text="DEPARTMENT"></Text></Column>
+               <Column><Text text="SALARY"></Text></Column>
+               <Column><Text text="LOCATION"></Text></Column>
+         </columns>
+         <items>
+                <ColumnListItem >
+                     <cells>
+                          <Text text="{employeeData>EmpId}"></Text>
+                          <Text text="{employeeData>Name}"></Text>
+                          <Text text="{employeeData>Department}"></Text>
+                          <Text text="{employeeData>Salary}"></Text>
+                          <Text text="{employeeData>Location}"></Text>
+                     </cells>
+                </ColumnListItem>
+         </items>
+     </Table>  -->
+
+
+
+
+
+<!-- task 1 on 18/02 -->
+
+
+  <Table id="idProductsTable" items="{employeeData>/employeee}" mode="MultiSelect" itemPress="onRowClick">
+		 <columns>
+			  <Column width="12em"><Text text="Employee ID" /></Column>
+			  <Column width="12em"><Text text="Name" /></Column>
+        <Column width="12em"><Text text="Department" /></Column>
+        <Column width="12em"><Text text="Salary" /></Column>
+        <Column width="12em"><Text text="Location" /></Column>
+		</columns>
+
+		<items>
+			<ColumnListItem vAlign="Middle" type="Active">
+				<cells>
+					<Text text="{employeeData>EmpId}" />
+					<Text text="{employeeData>Name}" />
+          <Text text="{employeeData>Department}" />
+          <Text text="{employeeData>Salary}" />
+          <Text text="{employeeData>Location}" />
+				</cells>
+			</ColumnListItem>
+		</items>
+	</Table>
+
+
+
+   <VBox>
+		  <f:SimpleForm binding="{employeeData2>/}">
+			<f:content>
+				<Label text="Emp ID" />
+				    <Input value="{employeeData2>EmpId}" />
+				<Label text="Name" />
+				    <Input value="{employeeData2>Name}"></Input>
+			  <Label text="Department" />
+				    <Input value="{employeeData2>Department}"></Input>
+				<Label text="Salary" />
+            <Input value="{employeeData2>Salary}" />
+        <Label text="Location" />
+            <Input  value="{employeeData2>Location}" />   
+
+        <Button press="onPress" text="button"></Button>    
+			</f:content>
+		</f:SimpleForm>
+	</VBox>  
+
+
+
+
+    </Page>
+</mvc:View>

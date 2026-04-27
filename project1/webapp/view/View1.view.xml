@@ -1,0 +1,106 @@
+<mvc:View controllerName="nm.project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+
+    <!-- 2 -->
+    <Input
+			id="inputName"
+			placeholder="Enter FirstName" 
+            width="50%">	
+	 </Input>
+    <Input
+			id="inputLastname"
+			placeholder="Enter LastName"
+            width="50%" >	
+	 </Input> 
+    <Button text="OK"
+			press="onPress">
+	  </Button>
+
+
+    
+
+    <!-- 1. -->
+    <Label text="" labelFor="date" />
+            <DatePicker id="date" valueFormat="yyyy-MM-dd" displayFormat="long" change="handleChange" />
+
+    <Label text="Image" />
+    <Image src=""/>
+        
+    <Link text="YouTube" href="https://www.youtube.com/" target="_blank" />
+
+        
+    <Label text="" />
+      <Switch state="true" change="onSwitchToggle" />
+
+    <Label text="" />
+      <SearchField placeholder="Search..." search="onSearch" width="100%" />
+
+    
+    <Label text="" />
+            <TextArea id="TA1" rows="4" cols="50" placeholder="Enter text..." />
+            <CheckBox text="Accept Terms" selected="false" select="onCheckBoxSelect" /> 
+
+
+
+
+      <!-- 3 -->
+      <!-- <Button
+        icon="sap-icon://world"
+        tooltip="World Icon"
+        press="onPress"
+       />   -->
+
+
+
+      <!-- 4 -->
+      <Button
+        text="Transparent Button"
+        type="Transparent"
+        press="onPress" />
+      <Button
+        text="Unstyled Button"
+        type="Unstyled"
+        press="onPress" />  
+    
+
+
+<!-- 5 -->
+    <Input
+			id="inputText"
+			placeholder="Enter text"
+			class="sapUiSmallMarginBottom" />
+
+    <Input
+			id="inputEmail"
+			type="Email"
+			placeholder="Enter email"
+			class="sapUiSmallMarginBottom" />
+
+
+  <!-- 6 -->
+      <SlideTile class="sapUiTinyMarginBegin sapUiTinyMarginTop">
+			<GenericTile
+				backgroundImage="../Images/image.png"
+				frameType="TwoByOne" press="pressOnTileOne">
+				<TileContent footer="August 21, 2016">
+					<NewsContent
+						contentText="SAP Unveils Powerful New Player Comparision Tool Exclusively on NFL.com"
+						subheader="Today, SAP News" />
+				</TileContent>
+			</GenericTile>
+			<GenericTile
+				backgroundImage="../Images/image.png"
+				frameType="TwoByOne" press="pressOnTileTwo">
+				<TileContent footer="August 21, 2016">
+					<NewsContent
+						contentText="Wind Map: Monitoring Real-Time and Forecasted Wind Conditions across the Globe"
+						subheader="Today, SAP News" />
+				</TileContent>
+			</GenericTile>
+		</SlideTile>
+
+    </Page>
+</mvc:View>

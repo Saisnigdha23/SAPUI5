@@ -1,0 +1,58 @@
+/* Enter your custom styles here */
+
+
+.loginPage {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100%;
+}
+
+
+.loginCard.sapFCard {
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(78, 71, 71, 0.724);
+    background: rgba(118, 245, 49, 0.95);
+    backdrop-filter: blurs(10px);
+    padding: 10px;
+}
+
+.customFooter {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 10px;
+    border-top: none;
+}
+
+.customFooter .sapMBtn {
+    margin-left: 10px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+
+.customFooter.sapMBtn:hover {
+    transform: translateY(-2px);
+}
+
+
+.sapMBtn[data-ui5-accesskey="r"],
+.sapMBtn[data-ui5-accesskey="c"] {
+  display: none;
+}
+
+
+
+.mainSplitApp {
+    background: linear-gradient(120deg, #d28935, #91a1b1);
+}
+
+
+.toolPage {
+    background: transparent;
+}
+
+
+.sideNav {
+    background: linear-gradient(180deg, #2ae6dd, #2c3e50);
+    color: white;
+    height: 100%;
+    border-right: none;
+}
